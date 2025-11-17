@@ -1,0 +1,1 @@
+"""Visual assistant prototype package."""
